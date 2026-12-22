@@ -55,7 +55,7 @@ const VerificationModal = ({ isOpen, onClose }: VerificationModalProps) => {
             {/* ✅ slightly wider so "the FaceTime" fits together more easily */}
             <div className="flex-1 min-w-0 max-w-[180px]">
               <h3 className="text-sm font-bold text-gray-900 whitespace-nowrap">
-                Playful
+                Rainloot
               </h3>
 
               {/* ✅ Force wrap rules:
